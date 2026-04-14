@@ -2,6 +2,7 @@ mod asserts;
 mod attach_location;
 mod functionality;
 mod intrinsics;
+mod memmove_soundness;
 mod nondet_prints;
 mod print_128;
 mod rule_locations;
